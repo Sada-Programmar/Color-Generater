@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hexcode & RGB Generator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 id="main">🎨 Hexcode & RGB Generator</h1>
+
+        <div class="color-display">
+            <h2 id="one" class="color-text">HexCode: <span>#FFFFFF</span></h2>
+            <h2 id="two" class="color-text">RGB: <span>rgb(255,255,255)</span></h2>
+        </div>
+
+        <button onclick="fee()">Generate Color</button>
+
+        <p class="text">
+            A hex color code like <code>#A3F25C</code> actually represents the same color in RGB form.
+            In hex, digits <b>0–9</b> stay the same, while letters <b>A–F</b> mean numbers <b>10–15</b>.
+            <br><br>
+            The 6 characters are split into 3 pairs — the first for <b>Red</b>, second for <b>Green</b>, and third for
+            <b>Blue</b>.
+            <br><br>
+            To find each color value (like Red):
+            Multiply the first digit of the pair by <b>16</b>, then add the second digit.
+            <br>
+            Example: <code>A3</code> → (10 × 16) + 3 = <b>163</b>
+            <br>
+            In the same way, you get Green and Blue values — forming your final RGB color.
+        </p>
+
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
